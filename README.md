@@ -1,10 +1,12 @@
 # Kavinda Supun Dissanayake
 
+[**kavindasupun.dev**](https://www.kavindasupun.dev/)
+
 **Software Engineer & AI Engineer · Sri Lanka**
 
 I build web and mobile apps, AI agents and business software. I work full-time as a Software Engineer at Idasara Digital (Pvt) Ltd. Alongside that role, I take on selected freelance projects, including remote work.
 
-[Portfolio](https://www.kavindasupun.dev/) · [Discuss a project](https://www.kavindasupun.dev/contact/) · [LinkedIn](https://www.linkedin.com/in/kavindasupundissanayake99/) · [Medium](https://medium.com/@kavindach4) · [Email me](mailto:kavindach4@gmail.com)
+[Discuss a project](https://www.kavindasupun.dev/contact/) · [LinkedIn](https://www.linkedin.com/in/kavindasupundissanayake99/) · [Medium](https://medium.com/@kavindach4) · [Email me](mailto:kavindach4@gmail.com)
 
 ## Selected projects
 
